@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 232｜Horizontal Layered Folk-Modern: compresses the place in a photo into a quiet folk-modernist editorial illustration of shallow, flat horizontal bands — fields, roads, walls, roofs, hedges and distant land — with simplified local buildings and geometric trees, any person reduced to one tiny isolated figure like a punctuation mark, very low visual density and abundant white space, on matte paper with light screen-print grain and an old-book illustration texture, in a heavily desaturated palette compressed from the photo (grey-green, sage, warm beige, pale grey, faded wine red, earth brown) under soft overcast light, with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-232 or asks for layered folk-modern landscape, muted horizontal-band editorial illustration from a photo.",
-  "short_description": "横向层状民艺：把照片压成一层层安静的横向色带风景，人物只是极小的标点",
+  "short_description": "鼠尾草绿山坡·丝网套色印刷·口袋书封：把照片压成一层层安静的横向色带风景，人物只是极小的标点",
   "zh-CN": {
-    "name": "横向层状民艺",
+    "name": "鼠尾草绿山坡·丝网套色印刷·口袋书封",
+    "old_name": "横向层状民艺",
+    "open": "怼脸拍的人和狗，进画后都不再看镜头，转成背影或侧身望向远山。就连咖啡桌和灯牌，背后也凭空接出灰绿山坡。",
+    "points": [
+      {
+        "title": "大杯子上方的小黑影",
+        "text": "咖啡桌那张，眼睛先落在桌上一排手柄和拿铁上，顺着右侧拿铁往山坡上扫，才撞见栏杆边端杯子的小黑影。手边杯子这么大、远处人影这么小，两下一比，桌面背后才真撑出远近。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "橘色底布改行当太阳",
+        "text": "橘底小柯基那张，原图垫在狗身后的亮橘底布，进画后改行当了太阳。橘圆盘下边被远山挡住一截，右下方又横过一朵白云，凭这两处遮挡，棚拍背景布真就成了挂在远方的景。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "上下分量要拉得很开：上方大半全留成空荡的哑光纸底，天空顶多放一轮太阳、一两朵云；下方把景物压扁，叠成几条横向浅平色带，再放一个很小的人影。大处够空、人影够小，远近一下就出来了。",
+    "trick_prompt": "哑光旧纸底编辑插画，上方大面积留白，下方景物压成横向层叠色带，人物缩成极小的点，低饱和灰绿配暖米色，带轻微丝网印刷颗粒。",
+    "when": "咖啡器具、纯色底宠物、LED点阵屏，或雪山与湖边老屋，想把物件往远处放的照片都合拍。",
     "tagline": "把照片压成一层层安静展开的横向色带风景，人物只是极小的标点。",
     "look": "照片里的场所被压成浅平的横向分层：田野、道路、墙面、屋顶、树丛和远景像一条条平缓展开的色带，建筑是简化的地方性结构，树和坡地变成抽象几何块面，形状略带笨拙。人若出现，只是一个极小的孤立人物，像叙事里的一个标点，不当主角。画面密度极低、留白极多，哑光纸面带轻微丝网颗粒和旧书插图般的肌理。颜色高度去饱和，从照片压缩成灰绿、鼠尾草绿、暖米、浅灰、褪色酒红和土褐，光线像阴天一样柔和。边角放几处小而轻的字。",
     "traits": ["横向分层", "民艺现代", "低密度", "灰绿米色", "孤立小人", "旧书丝网"],
