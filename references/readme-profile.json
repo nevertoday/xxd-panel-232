@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 232｜Horizontal Layered Folk-Modern: compresses the place in a photo into a quiet folk-modernist editorial illustration of shallow, flat horizontal bands — fields, roads, walls, roofs, hedges and distant land — with simplified local buildings and geometric trees, any person reduced to one tiny isolated figure like a punctuation mark, very low visual density and abundant white space, on matte paper with light screen-print grain and an old-book illustration texture, in a heavily desaturated palette compressed from the photo (grey-green, sage, warm beige, pale grey, faded wine red, earth brown) under soft overcast light, with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-232 or asks for layered folk-modern landscape, muted horizontal-band editorial illustration from a photo.",
+  "skill_description": "XXD Panel 232｜Sage-Green Hills · Screenprint Overprint · Pocket Book Cover: compresses the place in a photo into a quiet folk-modernist editorial illustration of shallow, flat horizontal bands — fields, roads, walls, roofs, hedges and distant land — with simplified local buildings and geometric trees, any person reduced to one tiny isolated figure like a punctuation mark, very low visual density and abundant white space, on matte paper with light screen-print grain and an old-book illustration texture, in a heavily desaturated palette compressed from the photo (grey-green, sage, warm beige, pale grey, faded wine red, earth brown) under soft overcast light, with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-232 or asks for layered folk-modern landscape, muted horizontal-band editorial illustration from a photo.",
   "short_description": "鼠尾草绿山坡·丝网套色印刷·口袋书封：把照片压成一层层安静的横向色带风景，人物只是极小的标点",
   "zh-CN": {
     "name": "鼠尾草绿山坡·丝网套色印刷·口袋书封",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Horizontal Layered Folk-Modern",
+    "name": "Sage-Green Hills · Screenprint Overprint · Pocket Book Cover",
+    "old_name": "Horizontal Layered Folk-Modern",
+    "open": "The people and dogs photographed up close stop looking at the camera once they enter the illustration. They're seen from behind or in profile, looking towards distant hills. Even behind the coffee table and illuminated sign, grey-green hills appear out of nowhere.",
+    "points": [
+      {
+        "title": "A tiny figure above the big cup",
+        "text": "In the coffee-table image, your eye lands first on the row of portafilter handles and the latte on the table. Follow the latte on the right up towards the hillside, and you'll spot a tiny figure holding a cup by the railing. The cup nearby is so big and the person in the distance so small; that contrast gives the scene a real sense of depth.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "The orange backdrop becomes the sun",
+        "text": "In the orange-background corgi image, the bright orange cloth behind the dog in the original photo becomes the sun in the illustration. The distant hills cover part of the orange disc, and a white cloud stretches across just below it on the right. Those two overlaps turn the studio backdrop into a distant landscape.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Stretch the balance between top and bottom: leave most of the upper area as empty, matte paper, with at most one sun and one or two clouds in the sky. Flatten the scenery below into a few shallow horizontal colour bands, then add one very small figure. With the open space so vast and the figure so small, the sense of distance comes through at once.",
+    "trick_prompt": "Editorial illustration on matte, aged paper, with a large open area above and scenery flattened into layered horizontal colour bands below; the person reduced to a tiny dot; muted grey-green with warm beige; subtle screenprint grain.",
+    "when": "A good fit for photos of coffee equipment, pets against a plain background, LED dot-matrix displays, or old houses by snowy mountains and lakes, when you want to place the objects farther away.",
     "tagline": "Compresses a photo into quiet horizontal bands of landscape, with a person only as a tiny punctuation mark.",
     "look": "The place in your photo is pressed into shallow, flat horizontal layers: fields, roads, walls, roofs, hedges and the distance unfold as gentle bands, buildings become simplified local structures, and trees and slopes turn into abstract geometric blocks with a slightly clumsy touch. If a person appears, they are one tiny isolated figure, like a punctuation mark in the story, never the main subject. Visual density is very low and white space is abundant, on matte paper with light screen-print grain and an old-book illustration texture. Colours are heavily desaturated and compressed from the photo into grey-green, sage, warm beige, pale grey, faded wine red and earth brown, under soft, overcast light. A few small, light words sit at the edges.",
     "traits": ["Horizontal bands", "Folk-modern", "Low density", "Grey-green and beige", "Lone tiny figure", "Old-book screen print"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "横に重なる民芸風景",
-    "tagline": "写真を、静かに横へ広がる帯状の風景に圧縮します。人はごく小さな句読点だけ。",
+    "name": "セージの丘・シルクスクリーンの重ね刷り・ポケット本の表紙",
+    "old_name": "横に重なる民芸風景",
+    "open": "人や犬をアップで撮った写真も、絵になるとカメラを見なくなり、後ろ姿や横向きで遠くの山を眺めます。コーヒーテーブルや光る看板の後ろにも、灰緑色の丘がふっとつながります。",
+    "points": [
+      {
+        "title": "大きなカップの上にいる小さな黒い人影",
+        "text": "コーヒーテーブルの絵では、まずテーブルに並んだ2つのポルタフィルターとラテに目がいきます。右側のラテから丘へ視線を移すと、手すりのそばでカップを持つ小さな黒い人影に気づきます。手元のカップは大きく、遠くの人影は小さい。この差で、テーブルの背後に奥行きが生まれます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "オレンジの背景布が太陽に",
+        "text": "オレンジ色の背景の前にいる小さなコーギーの絵では、元の写真で犬の後ろにあった明るいオレンジ色の布が、絵の中で太陽になっています。オレンジの太陽は下のほうが遠山に隠れ、右下には白い雲が横切ります。この2つの重なりで、スタジオ撮影用の背景布が遠くに広がる景色に見えてきます。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "上下の量に大きな差をつけます。上の大半は、マットな紙の地をそのまま広く空けます。空に置くのは、多くても太陽を1つ、雲を1、2つほど。下の景色は平たくつぶし、横長の淡い色帯を何本か重ねて、ごく小さな人影を1つ置きます。広い余白と小さな人影の組み合わせで、遠近がすっと見えてきます。",
+    "trick_prompt": "マットな古紙の地のエディトリアルイラスト。上部に広い余白を残し、下部の景色は横長の色帯を重ねて平たくまとめる。人物はごく小さな点のように描く。低彩度の灰緑色と暖かな生成り色。シルクスクリーン印刷の粒子感をわずかに加える。",
+    "when": "コーヒー器具、無地背景のペット、LEDドットマトリクス画面、雪山や湖畔の古い家など、物を遠くへ置いて見せたい写真に向いています。",
+    "tagline": "写真を、静かに広がる横長の色帯の風景へと圧縮し、人影はごく小さな句読点のように添えます。",
     "look": "写真の場所を、浅く平たい横の層に押しつぶします。畑、道、壁、屋根、生け垣、遠景が、ゆるやかに広がる色の帯になり、建物は簡略化された土地の構造、木や斜面は抽象的な幾何の面になり、形は少しぎこちなさを残します。人が出てくるとしても、ごく小さな孤立した人物で、物語の句読点のような存在であり、主役にはなりません。画面の密度はきわめて低く余白は非常に多く、マットな紙にシルクスクリーンの軽い粒子と古書の挿絵のような風合いがあります。色は大きく彩度を落とし、写真から灰緑、セージグリーン、暖かいベージュ、薄い灰、褪せたワインレッド、土色に圧縮され、光は曇り空のように柔らかです。隅に小さく軽い文字が少し入ります。",
-    "traits": ["横の層", "民芸モダン", "低い密度", "灰緑とベージュ", "孤立した小さな人", "古書のシルクスクリーン"],
+    "traits": ["横方向の色帯", "民藝モダン", "低密度", "灰緑色と生成り色", "孤立した小さな人影", "古書風シルクスクリーン"],
     "good": [
       "層のある開けた風景：畑と遠い山、海岸線、棚田、田舎道",
       "土地の気配がある村や街並み：屋根の連なり、長い塀、小さな駅",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "가로 층의 민예 풍경",
-    "tagline": "사진을 조용히 옆으로 펼쳐지는 띠 모양 풍경으로 압축합니다. 사람은 아주 작은 문장 부호일 뿐입니다.",
+    "name": "세이지 그린 언덕 · 실크스크린 오버프린트 · 포켓북 표지",
+    "old_name": "가로 층의 민예 풍경",
+    "open": "가까이서 찍은 사람과 개는 그림 속에서 더는 카메라를 보지 않고, 뒷모습이나 옆모습으로 먼 산을 바라봐요. 커피 테이블과 불 켜진 간판 뒤에도 회녹색 언덕이 자연스럽게 이어져요.",
+    "points": [
+      {
+        "title": "큰 컵 위 작은 검은 실루엣",
+        "text": "커피 테이블 그림은 테이블 위의 포터필터 두 개와 라테에 먼저 눈이 가요. 오른쪽 라테를 따라 언덕 쪽으로 시선을 옮기면, 난간 옆에서 컵을 든 작은 검은 실루엣이 보여요. 손 가까이의 컵은 이렇게 크고 먼 곳의 사람은 이렇게 작으니, 그 차이로 테이블 뒤에 거리감이 생겨요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "해가 된 주황색 배경천",
+        "text": "주황색 바탕의 작은 코기 그림에서는 원본 사진 속 강렬한 주황색 배경천이 그림에 들어오며 해가 돼요. 주황색 해 아랫부분은 먼 산에 가려지고, 오른쪽 아래에는 흰 구름 하나가 가로질러요. 이 두 군데가 가려진 덕분에 촬영용 배경천이 정말 멀리 펼쳐진 풍경처럼 보여요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "위아래의 비중을 크게 벌려요. 위쪽 대부분은 텅 빈 무광 종이 바탕으로 남기고, 하늘에는 해 하나와 구름 한두 개 정도만 둬요. 아래쪽 풍경은 납작하게 눌러 가로로 옅은 색 띠 몇 겹으로 쌓고, 아주 작은 사람 하나를 놓아요. 넓은 빈 곳과 작은 사람 덕분에 거리감이 단번에 살아나요.",
+    "trick_prompt": "무광 낡은 종이 바탕의 편집 일러스트, 위쪽은 넓게 비우고 아래쪽 풍경은 가로로 겹친 옅은 색 띠로 납작하게 구성, 인물은 아주 작은 점처럼, 채도 낮은 회녹색과 따뜻한 미색, 약한 실크스크린 인쇄 입자감",
+    "when": "커피 도구, 단색 배경의 반려동물, LED 도트 매트릭스 화면, 또는 설산과 호숫가 오래된 집처럼 사물을 멀리 놓고 싶은 사진에 잘 어울려요.",
+    "tagline": "사진을 조용히 펼쳐지는 가로 색 띠 풍경으로 압축하고, 사람은 아주 작은 문장 부호처럼 남겨요.",
     "look": "사진 속 장소를 얕고 납작한 가로 층으로 눌러 담습니다. 밭, 길, 담, 지붕, 덤불, 먼 풍경이 완만하게 펼쳐지는 색 띠가 되고, 건물은 단순화된 지역 건축으로, 나무와 언덕은 추상적인 기하 면으로 바뀌며 형태에는 조금 서툰 맛이 남습니다. 사람이 나온다면 아주 작은 외딴 인물 하나로, 이야기 속 문장 부호처럼 놓일 뿐 주인공이 되지 않습니다. 화면 밀도는 매우 낮고 여백은 아주 넓으며, 무광 종이에 옅은 실크스크린 입자와 옛 책 삽화 같은 질감이 있습니다. 색은 크게 채도를 낮춰 사진에서 회녹색, 세이지 그린, 따뜻한 베이지, 연회색, 바랜 와인색, 흙갈색으로 압축하고, 빛은 흐린 날처럼 부드럽습니다. 모서리에 작고 가벼운 글자가 조금 들어갑니다.",
-    "traits": ["가로 층", "민예 모던", "낮은 밀도", "회녹색과 베이지", "외딴 작은 사람", "옛 책 실크스크린"],
+    "traits": ["가로 색 띠 층", "현대 민예풍", "여백이 많은 구성", "회녹색과 미색", "따로 놓인 작은 인물", "오래된 책의 실크스크린"],
     "good": [
       "층이 있는 탁 트인 풍경: 들판과 먼 산, 해안선, 계단식 논, 시골길",
       "장소의 기운이 있는 마을과 거리: 이어진 지붕들, 긴 담장, 작은 역",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مشهد شعبي حديث بطبقات أفقية",
-    "tagline": "يضغط الصورة في أشرطة أفقية هادئة من المكان، ولا يظهر الشخص إلا علامة ترقيم صغيرة جداً.",
+    "name": "تلال خضراء مريمية · طباعة حريرية متراكبة · غلاف كتاب جيب",
+    "old_name": "مشهد شعبي حديث بطبقات أفقية",
+    "open": "الأشخاص والكلاب الذين صُوّروا عن قرب شديد لا يعودون ينظرون إلى الكاميرا في الرسم؛ بل يظهرون من الخلف أو من الجانب وهم يتأملون الجبال البعيدة. وحتى خلف طاولة القهوة واللافتة المضيئة، تظهر من العدم تلال خضراء مائلة إلى الرمادي.",
+    "points": [
+      {
+        "title": "صورة ظلية سوداء صغيرة فوق فنجان كبير",
+        "text": "في صورة طاولة القهوة، تقع العين أولاً على صف من مقابض القهوة وفنجان اللاتيه فوق الطاولة. ثم تتبع العين فنجان اللاتيه الموجود إلى اليمين صعوداً نحو التل، فتلمح صورة الشخص الظلية الصغيرة وهو يحمل فنجاناً عند الدرابزين. الفنجان كبير عند اليد، والشخص صغير في البعيد؛ ومن هذه المقارنة يظهر العمق خلف سطح الطاولة.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "قماش برتقالي يصير شمساً",
+        "text": "في صورة جرو الكورغي ذي الخلفية البرتقالية، تحوّلت الخلفية القماشية البرتقالية الفاقعة وراء الكلب في الصورة الأصلية إلى شمس في الرسم. يحجب الجبل البعيد جزءاً من أسفل القرص البرتقالي، وتعبر سحابة بيضاء أسفل اليمين؛ وبفضل موضعي الحجب هذين، بدت خلفية التصوير القماشية منظراً يمتد في البعيد.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "اجعل التفاوت بين المساحة العلوية والسفلية واضحاً: اترك معظم الجزء العلوي مساحة واسعة من الورق المطفأ الخالي، وفي السماء لا تظهر أكثر من شمس واحدة وسحابة أو سحابتين. اضغط عناصر المشهد في الأسفل لتصبح بضعة أشرطة لونية أفقية مسطحة وفاتحة، بعضها فوق بعض، ثم أضف شخصاً صغيراً جداً. ومع اتساع الفراغ وصغر الشخص إلى هذا الحد، يظهر الفرق بين القريب والبعيد بوضوح.",
+    "trick_prompt": "رسم تحريري على ورق قديم مطفأ، مساحة فارغة واسعة في الأعلى، عناصر المشهد في الأسفل مضغوطة في أشرطة أفقية متراكبة، الشخص نقطة صغيرة جداً، ألوان خضراء رمادية منخفضة التشبع مع بيج دافئ، حبيبات خفيفة توحي بملمس الطباعة المتراكبة بالشاشة الحريرية.",
+    "when": "يناسب صور أدوات القهوة، والحيوانات الأليفة على خلفية بلون واحد، وشاشات LED النقطية، أو البيوت القديمة قرب البحيرات والجبال الثلجية، حين يراد إظهار الأشياء كأنها تمتد إلى البعيد.",
+    "tagline": "يحوّل الصورة إلى منظر طبيعي من شرائط أفقية هادئة تتكشف طبقة بعد أخرى، ويجعل الشخص مجرد علامة ترقيم صغيرة جداً.",
     "look": "يُضغط المكان في صورتك إلى طبقات أفقية مسطّحة ضحلة: الحقول والطرق والجدران والأسطح والسياجات والأفق البعيد تنبسط أشرطةً لونية هادئة، وتصير المباني بنى محلية مبسّطة، والأشجار والمنحدرات كتلاً هندسية مجردة فيها شيء من الخرق. إن ظهر شخص فهو شخص واحد صغير جداً منعزل، كعلامة ترقيم في الحكاية، لا يكون العنصر الرئيسي أبداً. كثافة الصورة منخفضة جداً والفراغ واسع، على ورق غير لامع بحبيبات طباعة حريرية خفيفة وملمس رسوم الكتب القديمة. الألوان باهتة جداً، مضغوطة من الصورة إلى الأخضر الرمادي وأخضر المريمية والبيج الدافئ والرمادي الفاتح والخمري الباهت والبني الترابي، تحت ضوء ناعم كأنه يوم غائم. وتظهر في الأطراف كلمات قليلة صغيرة خفيفة.",
-    "traits": ["أشرطة أفقية", "شعبي حديث", "كثافة منخفضة", "أخضر رمادي وبيج", "شخص صغير منعزل", "طباعة حريرية بروح الكتب القديمة"],
+    "traits": ["طبقات أفقية", "حداثة بطابع شعبي", "كثافة بصرية منخفضة", "أخضر رمادي وبيج", "شخص صغير منعزل", "طباعة بالشاشة الحريرية بطابع الكتب القديمة"],
     "good": [
       "مناظر مفتوحة ذات طبقات: حقول وتلال بعيدة، خط ساحل، مدرجات زراعية، طريق ريفي",
       "قرى وشوارع لها روح المكان: صف من الأسطح، جدار طويل، محطة صغيرة",

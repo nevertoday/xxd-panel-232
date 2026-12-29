@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 232｜Horizontal Layered Folk-Modern
+# XXD Panel 232｜Sage-Green Hills · Screenprint Overprint · Pocket Book Cover
 
 **Compresses a photo into quiet horizontal bands of landscape, with a person only as a tiny punctuation mark.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The people and dogs photographed up close stop looking at the camera once they enter the illustration. They're seen from behind or in profile, looking towards distant hills. Even behind the coffee table and illuminated sign, grey-green hills appear out of nowhere.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A tiny figure above the big cup"><br><strong>A tiny figure above the big cup</strong><br>In the coffee-table image, your eye lands first on the row of portafilter handles and the latte on the table. Follow the latte on the right up towards the hillside, and you'll spot a tiny figure holding a cup by the railing. The cup nearby is so big and the person in the distance so small; that contrast gives the scene a real sense of depth.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The orange backdrop becomes the sun"><br><strong>The orange backdrop becomes the sun</strong><br>In the orange-background corgi image, the bright orange cloth behind the dog in the original photo becomes the sun in the illustration. The distant hills cover part of the orange disc, and a white cloud stretches across just below it on the right. Those two overlaps turn the studio backdrop into a distant landscape.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Stretch the balance between top and bottom: leave most of the upper area as empty, matte paper, with at most one sun and one or two clouds in the sky. Flatten the scenery below into a few shallow horizontal colour bands, then add one very small figure. With the open space so vast and the figure so small, the sense of distance comes through at once.
+
+Copy this line:
+
+> Editorial illustration on matte, aged paper, with a large open area above and scenery flattened into layered horizontal colour bands below; the person reduced to a tiny dot; muted grey-green with warm beige; subtle screenprint grain.
+
+**When to use it:** A good fit for photos of coffee equipment, pets against a plain background, LED dot-matrix displays, or old houses by snowy mountains and lakes, when you want to place the objects farther away.
+
+**Formerly:** Horizontal Layered Folk-Modern<br>**Keywords:** Horizontal bands · Folk-modern · Low density · Grey-green and beige · Lone tiny figure · Old-book screen print
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 232 prompt.
 
-- **What it looks like:** The place in your photo is pressed into shallow, flat horizontal layers: fields, roads, walls, roofs, hedges and the distance unfold as gentle bands, buildings become simplified local structures, and trees and slopes turn into abstract geometric blocks with a slightly clumsy touch. If a person appears, they are one tiny isolated figure, like a punctuation mark in the story, never the main subject. Visual density is very low and white space is abundant, on matte paper with light screen-print grain and an old-book illustration texture. Colours are heavily desaturated and compressed from the photo into grey-green, sage, warm beige, pale grey, faded wine red and earth brown, under soft, overcast light. A few small, light words sit at the edges.
-- **Keywords:** Horizontal bands · Folk-modern · Low density · Grey-green and beige · Lone tiny figure · Old-book screen print
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
